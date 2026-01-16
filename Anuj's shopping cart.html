@@ -1,0 +1,100 @@
+<html>
+<head>
+<title>Shopping cart</title>
+</head>
+<body>
+ <style>
+ body  {
+ font - family :  Arial,  sans-serif ;
+text-align: center ;
+background-color :  aliceblue;
+}
+h1  {
+color : blue;
+}
+.item  {
+background-color :  #ffa07a;
+broder : 2px solid #333;
+padding :  10px;
+margin :  10px;
+display : inline-block ;
+}
+.cart  {
+margin-top : 20px;
+padding:10px;
+background-color:  #aaf0d1;
+display: inline-block;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+<h1>Welcome to Sports Shop!</h1>
+<p>Click the button to add an item to the cart.</p>
+<div class="item">
+<p>
+<img src="https://factsonsport.weebly.com/uploads/4/2/4/9/42493911/s558697907727836376_p6_i1_w1740.jpeg"height=100 width=100>  Basketball-₹600</p>
+<button onclick="addToCart('Basketball',600)">Add  to cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://tse1.mm.bing.net/th/id/OIP.GuckXi3RLmzQhYPi169nZQHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"height=100 width=100>  Football-₹600</p>
+<button onclick="addToCart('Football',600)">Add to Cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://nwscdn.com/media/catalog/product/f/o/forza_size_5_competition_standard_volleyball_for_all_volleyball_tournaments_and_matches.jpg"height=100 width=100>  Volleyball-₹600</p>
+<button onclick="addToCart('Volleyball',600)">Add to Cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://tse4.mm.bing.net/th/id/OIP.vz_u5mM4nqC7d3oMckYjbQHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"height=100 width=100>  Badminton -₹600</p>
+<button onclick="addToCart('Badminton',600)">Add to Cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://tse4.mm.bing.net/th/id/OIP.yvwqZaT813W0xFX7DR9I4gHaE8?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"height=100 width=100>  Cricket-₹600</p>
+<button onclick="addToCart('Cricket',600)">Add to Cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://tse2.mm.bing.net/th/id/OIP.LWejIOqlvVbw3pZ51scvJgHaEW?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"height=100 width=100>Table Tennis  -₹600</p>
+<button onclick="addToCart('Table Tennis',600)">Add to Cart</button>
+</div>
+
+<div class="item">
+<p>
+<img src="https://png.pngtree.com/thumb_back/fh260/background/20210831/pngtree-tennis-grass-lawn-green-background-image_772497.jpg"height=100 width=100>Lawn Tennis  -₹600</p><button onclick="addToCart('Lawn Tennis',600)">Add to Cart</button>
+</div>
+
+<div class="cart">
+<h3>Shopping Cart</h3>
+<p id="cartList">Cart is empty</p>
+<h3>Total: ₹<span
+ id="totalAmount">0</span></h3>
+</div>
+
+
+<script>
+let totalAmount=0;
+function addToCart(item, price){
+let cart = document.getElementById("cartList");
+let total = document.getElementById("totalAmount");
+// Update cart items
+if(cart.innerHTML === "Cart is empty") {
+cart.innerHTML = item;
+} else {
+cart.innerHTML =+","+ item;
+}
+// Update total amount
+totalAmount += price;
+total.innerHTML = totalAmount;
+}
+</script>
+</body>
+</html>
